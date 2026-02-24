@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+yfinance
+scipy
+scikit-learn
+empyrical
+pyfolio
+jupyter
