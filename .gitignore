@@ -6,5 +6,4 @@ __pycache__/
 .ipynb_checkpoints/
 data/*.csv
 reports/*.csv
-*.sqlite3
 .env
