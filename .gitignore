@@ -1,0 +1,10 @@
+# virtual env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/*.csv
+reports/*.csv
+*.sqlite3
+.env
